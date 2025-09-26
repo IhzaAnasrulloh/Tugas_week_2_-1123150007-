@@ -13,7 +13,7 @@ print('Input tidak valid. Masukkan angka.');
 }
 void main() {
 while (true) {
-print('\n=== Kalkulator Sederhana ===');
+print('\n=== KALKULATOR SEDERHANA MILIK IJA DAN TIDAK BOLEH DI GANGGU GUGAT===');
 print('1) Tambah');
 print('2) Kurang');
 print('3) Kali');
@@ -22,23 +22,43 @@ print('5) Keluar');
 stdout.write('Pilih [1-5]: ');
 final pilih = stdin.readLineSync()?.trim();
 if (pilih == '5') {
-print('Bye!');
+print('SAYA AKAN KEMBALI KE KAMPUNG HALAMAN SAYA "SOLO"');
 return;
 }
 final a = _readNumber('Masukkan angka pertama');
 final b = _readNumber('Masukkan angka kedua');
 switch (pilih) {
 case '1':
-print('Hasil: ${a + b}');
+double hasil_ayatra = penambahan_basis(a, b);
+print('Hasil: $hasil_ayatra');
 break;
 case '2':
-print('Hasil: ${a - b}');
+double hasil_ayatra = pengurangan_basis(a, b);
+print('Hasil: $hasil_ayatra');
 case '3':
-print('Hasil: ${a * b}');
+double hasil_ayatra = perkalian_basis(a, b);
+print('Hasil: $hasil_ayatra');
 case '4':
-print('Hasil: ${a / b}');
+double hasil_ayatra = pembagian_basis(a, b);
+print('Hasil: $hasil_ayatra');
 default:
 print('Pilihan tidak dikenal.');
 }
 }
+}
+
+double penambahan_basis (double a, double b){
+  return a + b;
+}
+
+double pengurangan_basis (double a, double b){
+  return a - b;
+}
+
+double perkalian_basis (double a, double b){
+  return a * b;
+}
+
+double pembagian_basis (double a, double b){
+  return a / b;
 }
